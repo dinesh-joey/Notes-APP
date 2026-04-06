@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f9f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+} 
+
+h2 {
+    color: #2ecc71;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 4px;
+    border: 2px solid #ddd;
+}
+
+button {
+    padding: 10px;
+    background-color: #2ecc71;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in;
+}
+
+button:hover {
+    background-color: #27ae60;
+}
+
+.search-box {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+
+.search-box::after {
+    content: "🔍";
+    position: absolute;
+    right: 90px;
+    top: 36%;
+    transform: translateY(-50%);
+}
+
+#search-input {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+#search-input:focus {
+    border-color: #2ecc71;
+    box-shadow: 0 0 8px rgba(46, 204, 113, 0.4);
+}
+
+#search-input::placeholder {
+    color: #aaa;
+}
+
+#notes-list {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#notes-list li {
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#notes-list button {
+    background-color: #e74c3c;
+    padding: 5px 10px;
+}
+
+#notes-list button:hover {
+    background-color: #c0392b;
+}
